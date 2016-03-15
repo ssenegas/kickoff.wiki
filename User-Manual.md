@@ -459,22 +459,22 @@ Press the F.B to start the run. The duration for which the F.B is kept pressed d
 There are two distinct J/S controls: BEFORE touching the ball and AFTER touching the ball.
 
 BEFORE
-                            Jump Over The Ball
-           Slight Left Bias         |          Slight Right Bias
-                            \                 /
-          More Left Bias ----- Straight Kick ----- More Right Bias
-                            /                 \
-   Pass Ball To Left Player         |          Pass Ball To Right Player
-                                No Action
+                             Jump Over The Ball
+            Slight Left Bias         |          Slight Right Bias
+                             \                 /
+           More Left Bias ----- Straight Kick ----- More Right Bias
+                             /                 \
+    Pass Ball To Left Player         |          Pass Ball To Right Player
+                                 No Action
 
 AFTER
-                               Dip The Ball
-       Dip And Swerve The Ball      |       Dip And Swerve The Ball
-                            \                /
-             Swerve Ball -----  No Action   ----- Swerve Ball
-                            /                \
-                     No Action      |       No Action
-                                No Action
+                                Dip The Ball
+        Dip And Swerve The Ball      |       Dip And Swerve The Ball
+                             \                /
+              Swerve Ball -----  No Action   ----- Swerve Ball
+                             /                \
+                      No Action      |       No Action
+                                 No Action
 
 Only the player taking the free kick has swerve control of the ball.
 
