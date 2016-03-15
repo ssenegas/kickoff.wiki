@@ -1,4 +1,4 @@
-summary Details of technical aspects about tactics in openkickoff.
+Details of technical aspects about tactics in openkickoff.
 
 # Introduction
 
