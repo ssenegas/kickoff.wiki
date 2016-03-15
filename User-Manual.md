@@ -5,7 +5,7 @@ This page details the original user manual of Kick Off 2.
 Kick Off 2 retains the pace and accuracy of the universally acclaimed Kick Off. A soccer simulation with a full size multi directional scrolling pitch and the players, markings, goals etc in correct proportions. Both teams play the game strictly according to tactics.
 Players move into position to receive passes and gain possession. The ball, as in the real game, travels ahead of the player thus making a tackle is a matter of skill rather than of chance.
 
-Kick Off 2 like real soccer, requires skills in ball control for passing, dribbling, shooting etc. Accuracy in shooting, the ability to swerve or bend the ball to score when taking free kicks needs a lot of practice. The practice option allows you to practice the ball skills and set pieces without being harassed by the opposition. Take your time and posites without being hara you to practice the ball ctice the skills to perfection. If two players are to team up, it is an ideal opportunity to practice ONE - TWO up and down the pitch.
+Kick Off 2 like real soccer, requires skills in ball control for passing, dribbling, shooting etc. Accuracy in shooting, the ability to swerve or bend the ball to score when taking free kicks needs a lot of practice. The practice option allows you to practice the ball skills and set pieces without being harassed by the opposition. Take your time and practice the skills to perfection. If two players are to team up, it is an ideal opportunity to practice ONE - TWO up and down the pitch.
 
 Each player on the pitch has a unique combination of attributes and skills suitable for the skill level at which the game is being played. An international is superior to a 4th division player in all departments.
 
@@ -14,7 +14,7 @@ A host of playing options are provided. One of the most useful options is the pr
 There is a league and cup tournament with sudden death penalty shoot outs in case of a draw. The teams in a league are on the whole evenly matched but with different styles of play and the player skills to match that style. There is an option to load your own team from Player Manager along with you own tactics to play another Player
 Manager team in a single game or enter league and cup tournaments.
 
-The of play and ecial events selection in the main menu allows data disks to be loaded.
+The special events selection in the main menu, allows data disks to be loaded.
 
 Kick Off 2 also provides the facility to change strip colours and designs. On expanded machines, there are additional sound effects.
 
@@ -377,7 +377,7 @@ The keeper is computer controlled except in the following cases.
 The control is transferred to the main player. The keeper stands in the centre and starts to move as soon as the F.B is pressed. The longer the F.B is kept pressed, the bigger the movement.
 
 JOYSTICK DIRECTIONS
-{{{
+
                                 JUMP
                         DIVE     |     DIVE
                            \           /
@@ -385,7 +385,7 @@ JOYSTICK DIRECTIONS
                            /           \
                         DIVE     |     DIVE
                                STOOP
-}}}
+
 ## 11.2 TAKING GOAL KICKS
 
 The keeper automatically takes the goal kick unless the player wishes to do so. If the player does not exercise the option quickly, the computer will take control. Move the J/S in the required position before the keeper kicks or throws the ball. Press the F.B to quickly boot the ball upfield to catch the opposition out of position or to stop the keeper wasting time.
