@@ -391,7 +391,7 @@ JOYSTICK DIRECTIONS
 The keeper automatically takes the goal kick unless the player wishes to do so. If the player does not exercise the option quickly, the computer will take control. Move the J/S in the required position before the keeper kicks or throws the ball. Press the F.B to quickly boot the ball upfield to catch the opposition out of position or to stop the keeper wasting time.
 
 There are 9 types of goal kicks :
-{{{
+
                                 HARD AHEAD
                       HARD LEFT     |      HARD RIGHT
                             \                /
@@ -399,7 +399,7 @@ There are 9 types of goal kicks :
                             /                \
                       SOFT LEFT     |      SOFT RIGHT
                                 SOFT AHEAD
-}}}							
+							
 ## 11.3 CONTROLS
 
 AMIGA - Joystick Only.
@@ -457,7 +457,7 @@ If two players are playing in team mode, the main player takes the free kick and
 Press the F.B to start the run. The duration for which the F.B is kept pressed determines the height of the ball. The longer the button is kept pressed, the higher the ball will rise. The strength of the kick is randomly computer controlled.
 
 There are two distinct J/S controls: BEFORE touching the ball and AFTER touching the ball.
-{{{
+
 BEFORE
                             Jump Over The Ball
            Slight Left Bias         |          Slight Right Bias
@@ -475,7 +475,7 @@ AFTER
                             /                \
                      No Action      |       No Action
                                 No Action
-}}}
+
 Only the player taking the free kick has swerve control of the ball.
 
 With practice, he can dip the ball into opposition net or bend the ball round the opposition wall. The controls give infinite control on the kick and with practice, a match winner. If the ball is passed to another player, normal ball controls are resumed.
