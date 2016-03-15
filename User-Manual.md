@@ -458,7 +458,7 @@ Press the F.B to start the run. The duration for which the F.B is kept pressed d
 
 There are two distinct J/S controls: BEFORE touching the ball and AFTER touching the ball.
 
-BEFORE
+    BEFORE
                              Jump Over The Ball
             Slight Left Bias         |          Slight Right Bias
                              \                 /
@@ -467,7 +467,7 @@ BEFORE
     Pass Ball To Left Player         |          Pass Ball To Right Player
                                  No Action
 
-AFTER
+    AFTER
                                 Dip The Ball
         Dip And Swerve The Ball      |       Dip And Swerve The Ball
                              \                /
