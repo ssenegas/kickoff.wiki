@@ -47,23 +47,88 @@ As an example, reading the 5-3-2.tac gives the following results
 
 In open  kick off, this format as been replaced by a normal xml file
 
-    <?xml version="1.0" encoding="UTF-8"?>
-    <tactic version="1.0" name="4-3-3" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
-        <player shirt="2">
-            <region name="area1">
-                <x>348</x>
-                <y>147</y>
-            </region>
-            <region name="area2">
-                <x>318</x>
-                <y>321</y>
-            </region>
-            <region name="area3">
-                <x>360</x>
-                <y>660</y>
-            </region>
-            <region name="area4">
-                <x>468</x>
-                <y>1080</y>
-            </region>
+	<?xml version="1.0" encoding="UTF-8"?>
+	<tactic version="1.0" name="5-3-2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+		<player shirt="2">
+			<region name="area1">
+				<x>426</x>
+				<y>12</y>
+			</region>
+			<region name="area2">
+				<x>498</x>
+				<y>387</y>
+			</region>
+			<region name="area3">
+				<x>540</x>
+				<y>747</y>
+			</region>
+			<region name="area4">
+				<x>468</x>
+				<y>1209</y>
+			</region>
+			<region name="area5">
+				<x>480</x>
+				<y>39</y>
+			</region>
+			<region name="area6">
+				<x>618</x>
+				<y>306</y>
+			</region>
+			<region name="area7">
+				<x>648</x>
+				<y>639</y>
+			</region>
+			<region name="area8">
+				<x>642</x>
+				<y>960</y>
+			</region>
+			<region name="area9">
+				<x>432</x>
+				<y>6</y>
+			</region>
+			<region name="area10">
+				<x>726</x>
+				<y>264</y>
+			</region>
+			<region name="area11">
+				<x>786</x>
+				<y>627</y>
+			</region>
+			<region name="area12">
+				<x>780</x>
+				<y>936</y>
+			</region>
+			<region name="corner1">
+				<x>666</x>
+				<y>345</y>
+			</region>
+			<region name="corner2">
+				<x>660</x>
+				<y>336</y>
+			</region>
+			<region name="corner3">
+				<x>636</x>
+				<y>339</y>
+			</region>
+			<region name="corner4">
+				<x>624</x>
+				<y>438</y>
+			</region>
+			<region name="kickoff_own">
+				<x>426</x>
+				<y>1</y>
+			</region>
+			<region name="kickoff_def">
+				<x>432</x>
+				<y>1020</y>
+			</region>
+			<region name="goalkick_own">
+				<x>486</x>
+				<y>1</y>
+			</region>
+			<region name="goalkick_def">
+				<x>810</x>
+				<y>1350</y>
+			</region>
+		</player>
     (...)
