@@ -1,6 +1,6 @@
-The tactics positioned players depending on position of the ball on the pitch irrespective as to which side had the possession of the ball. 
+The tactic position players depending on position of the ball on the pitch irrespective as to which side had the possession of the ball.
 
-# Details
+## Details ##
 
 Tactics can be designed using the Player Manager designer
 The pitch is divided in 12 areas like this 
@@ -11,7 +11,7 @@ During the game, depending on the ball location on the pitch, each players knows
 
 Since Final Whistle players movements depend on the ball position and whether the team is attacking or defending. Which gives more game strategy. 
 
-# Internal structure
+## Internal structure ##
 
 Here is a detail about internal structure of player manager original .tac files
 Tactic data is stored as 10 x 80 bytes
