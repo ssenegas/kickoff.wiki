@@ -4,3 +4,4 @@
   * **Developer's Guide**
     * [[Pitch]]
     * [[Tactic]]
+    * [[Player]]
