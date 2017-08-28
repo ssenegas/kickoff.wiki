@@ -15,7 +15,7 @@ Since Final Whistle players movements depend on the ball position and whether th
 Here is a detail about internal structure of player manager original .tac files
 There is only 10 players because the goalie does his own thing. 
 
-10 players x 20 areas x 1 position x, y coded on 2 bytes -> 800 bytes.
+10 players x 20 areas x 1 position (x, y) coded on 2 bytes -> 800 bytes.
 
 XY coordinates when were to stand on the pitch, the unit is pixels, with 0,0 at the top left corner flag.
 After that follows where the player should stand during corners, kick offs etc.
