@@ -4,4 +4,7 @@ The term “sprite” (similar to “spirit,” “goblin,” or “elf”) has 
 
 The following "sprite sheet" image shows a complete cycle of a football player running 8 directions. Each box contains a frame of animation. When these frames are shown sequentially over a period of time, they appear as an animated image.
 
+The sprite sheet size is 320 x 176 pixels, each tile is 16 x 16 pixels. Which gives 20 x 11 tiles.
+64 first tiles, 8 tiles animation per direction, are for the running animation.
+
 ![style1a](https://github.com/ssenegas/kickoff/blob/master/android/assets/entities/style1a.png)
