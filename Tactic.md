@@ -47,15 +47,23 @@ As an example, reading the 5-3-2.tac gives the following results
 
 In open  kick off, this format as been replaced by a normal xml file
 
-`<?xml version="1.0" encoding="UTF-8"?>`
-`<tactic version="1.0" name="4-3-3" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">`
-    `<player shirt="2">`
-        `<region name="area1">`
-            `<x>348</x>`
-            `<y>147</y>`
-        `</region>`
-        `<region name="area2">`
-            `<x>318</x>`
-            `<y>321</y>`
-        `</region>`
-        `...`
+> `<?xml version="1.0" encoding="UTF-8"?>`
+> `<tactic version="1.0" name="4-3-3" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">`
+>     `<player shirt="2">`
+>         `<region name="area1">`
+>             `<x>348</x>`
+>             `<y>147</y>`
+>         `</region>`
+>         `<region name="area2">`
+>             `<x>318</x>`
+>             `<y>321</y>`
+>         `</region>`
+>         `<region name="area3">`
+>             `<x>360</x>`
+>             `<y>660</y>`
+>         `</region>`
+>         `<region name="area4">`
+>             `<x>468</x>`
+>             `<y>1080</y>`
+>         `</region>`
+>         `...`
