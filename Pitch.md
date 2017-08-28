@@ -4,6 +4,6 @@ The pitches in the games in the Kick Off Series were stored on the floppies usin
 
 In open kick off it is nearly the same except that bitmap has been converted from IFF amiga format to PNG and tilemap has been converted from binary to a TMX file, which is a XML description of the tilemap used by TilED map editor.
 
-[TilED](http://www.mapeditor.org/) is a generic tile map editor for Windows/Linux/Mac OS X that allows you to create tile layers as well as object layers, containing arbitrary shapes for trigger areas and other purposes.
+[TilED](http://www.mapeditor.org/) is a generic tile map editor for Windows/Linux/macOS that allows you to create tile layers as well as object layers, containing arbitrary shapes for trigger areas and other purposes.
 
 Libgdx features a [generic maps API](https://github.com/libgdx/libgdx/wiki/Tile-maps) including tiled maps and supports loading TMX/Tiled maps.
