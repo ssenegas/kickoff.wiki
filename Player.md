@@ -7,4 +7,5 @@ The following "sprite sheet" image shows a complete cycle of a football player r
 * each sprite is 16 x 16 pixels (20 x 11 tiles)
 * 8 directions
 * 8 running frames
+
 ![style1a](https://github.com/ssenegas/kickoff/blob/master/android/assets/entities/style1a.png)
