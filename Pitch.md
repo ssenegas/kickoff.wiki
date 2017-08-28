@@ -1,4 +1,6 @@
-The pitches in the games in the Kick Off Series were stored on the floppies using a technique called tiling. Two files are used for each pitch: A bitmap which contains a number of 16 x 16 pixel tiles and a tilemap which holds indices into the bitmap. The size of the maps are 80 x 96 tiles and consequently the size of a full image is 1280 x 1536 pixels, but pitch size is 76 x 116 yards (912 x 1392 pixels).
+The pitches in the games in the Kick Off Series were stored on the floppies using a technique called tiling. Two files are used for each pitch: A bitmap which contains a number of 16 x 16 pixel tiles and a tilemap which holds indices into the bitmap. The size of the maps are 80 x 96 tiles and consequently the size of a full image is 1280 x 1536 pixels.
+
+Overall scale is 12 pixels to 1 yard, and the pitch size is 76 x 116 yards (912 x 1392 pixels).
 
 ![classic](https://github.com/ssenegas/kickoff/blob/master/android/assets/pitches/classic.png)
 
