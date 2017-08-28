@@ -45,6 +45,7 @@ As an example, reading the 5-3-2.tac gives the following results
 	playerIndex:10
 	120, 213, 138, 513, 120, 888, 132, 1209, 348, 246, 186, 558, 246, 1113, 234, 1200, 828, 162, 324, 642, 324, 1074, 366, 1296, 114, 522, 114, 522, 246, 636, 168, 693, 180, 42, 18, 1380, 732, 42, 522, 1254
 
+## Current implementation ##
 In open  kick off, this format as been replaced by a xml file
 
     <?xml version="1.0" encoding="UTF-8"?>
