@@ -10,16 +10,16 @@ During the game, depending on the ball location on the pitch, each players knows
 
 Since Final Whistle players movements depend on the ball position and whether the team is attacking or defending. Which gives more game strategy. 
 
-## Internal structure ##
+## Original file ##
 
 Here is a detail about internal structure of player manager original .tac files
-Tactic data is stored as 10 x 80 bytes
+There is only 10 players because the goalie does his own thing. 
 
-There are only 10 players because the goalie does his own thing. 
+10 players x 20 areas x 1 position x, y coded on 2 bytes -> 800 bytes.
 
 XY coordinates when were to stand on the pitch, the unit is pixels, with 0,0 at the top left corner flag.
 After that follows where the player should stand during corners, kick offs etc.
-The tactic description seems to be after the fisrt 800 bytes
+The tactic description seems to be after the first 800 bytes
 
 As an example, reading the 5-3-2.tac gives the following results
 
@@ -45,7 +45,7 @@ As an example, reading the 5-3-2.tac gives the following results
 	playerIndex:10
 	120, 213, 138, 513, 120, 888, 132, 1209, 348, 246, 186, 558, 246, 1113, 234, 1200, 828, 162, 324, 642, 324, 1074, 366, 1296, 114, 522, 114, 522, 246, 636, 168, 693, 180, 42, 18, 1380, 732, 42, 522, 1254
 
-In open  kick off, this format as been replaced by a normal xml file
+In open  kick off, this format as been replaced by a xml file
 
     <?xml version="1.0" encoding="UTF-8"?>
         <tactic version="1.0" name="5-3-2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
