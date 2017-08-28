@@ -12,7 +12,7 @@ Since Final Whistle players movements depend on the ball position and whether th
 
 ## Original file ##
 
-Here is a detail about internal structure of player manager original .tac files
+Here is a detail about internal structure of [Player Manager](http://www.top80sgames.com/site/content/player-manager) original .tac files
 There is only 10 players because the goalie does his own thing. 
 
 10 players x 20 areas x 1 position (x, y) coded on 2 bytes -> 800 bytes.
