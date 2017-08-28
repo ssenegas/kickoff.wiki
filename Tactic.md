@@ -21,7 +21,7 @@ XY coordinates when were to stand on the pitch, the unit is pixels, with 0,0 at 
 After that follows where the player should stand during corners, kick offs etc.
 The tactic description seems to be after the fisrt 800 bytes
 
-As example, reading the 5-3-2.tac gives the following results
+As an example, reading the 5-3-2.tac gives the following results
 
 	Loading tactics file: 5-3-2.tac
 	playerIndex:1
@@ -44,3 +44,18 @@ As example, reading the 5-3-2.tac gives the following results
 	456, 621, 432, 924, 462, 1245, 468, 1332, 456, 717, 468, 891, 462, 1263, 450, 1293, 456, 621, 480, 924, 450, 1245, 456, 1332, 408, 678, 414, 576, 390, 816, 432, 888, 456, 516, 480, 1368, 456, 516, 432, 1368
 	playerIndex:10
 	120, 213, 138, 513, 120, 888, 132, 1209, 348, 246, 186, 558, 246, 1113, 234, 1200, 828, 162, 324, 642, 324, 1074, 366, 1296, 114, 522, 114, 522, 246, 636, 168, 693, 180, 42, 18, 1380, 732, 42, 522, 1254
+
+In open  kick off, this format as been replaced by a normal xml file
+
+`<?xml version="1.0" encoding="UTF-8"?>`
+`<tactic version="1.0" name="4-3-3" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">`
+    `<player shirt="2">`
+        `<region name="area1">`
+            `<x>348</x>`
+            `<y>147</y>`
+        `</region>`
+        `<region name="area2">`
+            `<x>318</x>`
+            `<y>321</y>`
+        `</region>`
+        `...`
