@@ -1,6 +1,6 @@
 This page details the original user manual of Kick Off 2.
 
-# 1.0 INTRODUCTION
+# 1.0 Introduction
 
 Kick Off 2 retains the pace and accuracy of the universally acclaimed Kick Off. A soccer simulation with a full size multi directional scrolling pitch and the players, markings, goals etc in correct proportions. Both teams play the game strictly according to tactics.
 Players move into position to receive passes and gain possession. The ball, as in the real game, travels ahead of the player thus making a tackle is a matter of skill rather than of chance.
@@ -22,7 +22,7 @@ The action replay facility allows you to see the goals at normal pace or in slow
 
 There are 24 referees and they have their own distinctive temperaments. You will soon know which referee turns a blind eye and which one has a pack of red cards to distribute. On the other hand, like human beings, they will have good days and bad days. You never know, you may catch Sean Willis on a good day but Gary Penn - unlikely!
 
-# 2.0 MAIN MENU
+# 2.0 Main Menu
 
 There are 9 main menu options
 
@@ -62,7 +62,7 @@ This option is used to edit a file of action replay goals to create a golden goa
 
 This option enables the design of custom kits for a single game only.
 
-# 3.0 THE OPTIONS
+# 3.0 The Options
 
 The options in this menu once set remain unchanged until changed.
 
@@ -120,7 +120,7 @@ Yes or No, if the answer is yes, the ball direction can be altered for a short d
 
 Yes or No, you may select any of the 24 referees. The referees play a very important part in the game.
 
-# 4.0 THE PLAYERS
+# 4.0 The Players
 
 Each player on the pitch has a unique mixture of attributes and skills.
 
@@ -133,7 +133,7 @@ PASSING - SHOOTING - TACKLING
 The unique mixture determines the performance of the player. For instance, a player of great pace but with poor stamina will not perform well as the match nears the end and should be substituted if there is extra time in a cup match. Similarly a player with high
 aggression will go for a ball and if he has good tackling skills will succeed in getting the possession but with low tackling skills is likely to foul the opposition and may even collect a red card if seen by the referee.
 
-# 5.0 SELECTING SKILL LEVEL
+# 5.0 Selecting Skill Level
 
 There are 5 skill levels plus a special level.
 
@@ -155,13 +155,13 @@ The Player Manager level allows you to load a team trained in Player Manager to 
 
 When Player Manager level is selected, you will be asked to insert your P.M data disk in the drive. The whole squad along with the current tactics will be loaded. The current tactics can however be replaced with new tactics.
 
-# 6.0 SELECTING THE NUMBER OF PLAYERS
+# 6.0 Selecting the number of players
 
 1 to 4 players can play on the AMIGA using a joystick adaptor.
 
 TEAM SELECTION screen (see 8.0) provides the opportunity to select number of players and how they are to play i.e against the computer, against each other etc.
 
-# 7.0 GAME OPTIONS
+# 7.0 Game Options
 
 All the four options are selected via the main menu.
 
@@ -173,7 +173,7 @@ Two players can play against the computer or against each other. One player game
 
 On selecting this menu option, you will be asked
 
-Number of players : 1,2,3 or 4
+Number of players : 1, 2, 3 or 4
 Select Team screens give you the opportunity to select both teams.
 The winner of the toss decides whether to play Up or Down the pitch.
 The name of the referee is displayed.
@@ -244,7 +244,7 @@ CAUTION - It is up to players to ensure that there is no duplication of team nam
 
 The cup tournament is for 8 teams and is on a knock out basis. In case of a draw, there is extra time. If there is still no result, a sudden death penalty shoot out feature is used to decide the result (See 15.0 for rules).
 
-# 8.0 TEAM SELECTION
+# 8.0 Team Selection
 
 ## 8.1 PLAY OPTIONS
 
@@ -316,7 +316,7 @@ TEAM B : Player 2 select JS.2 and Player 4 select JS.4. Follow the procedure for
 
 The names of the 4 tactics in current use are displayed. Use the keyboard as detailed in 7.11 to select the tactics at kick off.
 
-# 9.0 PLAYER CONTROL
+# 9.0 Player Control
 
 ## 9.1 MOVEMENT
 
@@ -338,7 +338,7 @@ This tackle can be done from any direction. A sliding tackle on an opponent with
 
 Reverse the direction of the joystick when the ball is in the air for a scissor kick.
 
-# 10.0 BALL CONTROL
+# 10.0 Ball Control
 
 Kick Off 2 controls have been specially designed for ease of use. In a fast moving game and under pressure, there is no time to remember complicated joystick movements, the action has to be instinctive. The controls are simple and can be learnt and practiced to perfection in PRACTICE in the main menu. The ball control becomes even more deadly
 if AFTER TOUCH is used.
@@ -368,7 +368,7 @@ If the ball is on the ground, reversing the joystick direction will chip the bal
 This option can be activated in the option menu. It allows the player to alter the direction of the ball by a small amount after shooting the ball. The direction must be changed immediately after shooting the ball as the control is only effective for a very short time.
 After touch can be used to devastating effect with practice. Move the joystick in the direction you wish to go(forwards positions of the joystick only) immediately after shooting the ball.
 
-# 11.0 KEEPER CONTROL
+# 11.0 Keeper Control
 
 The keeper is computer controlled except in the following cases.
 
@@ -413,7 +413,7 @@ A league game or cup match can not be terminated.
 
 AMIGA - Press ESC Key
 
-# 12.0 SET PIECES
+# 12.0 Set Pieces
 
 ## 12.1 CORNER KICKS
 
@@ -492,7 +492,7 @@ A wall of players is formed 10 yards (approx.) from the ball in direct path of t
 The computer automatically throws the ball to the nearest player in position to receive the ball. The control can be however assumed by the player. There is an option to do a direct SHORT or LONG throw.
 Move the joystick in the five forward positions and press the F.B for a short throw. If the F.B is not pressed soon, the computer will automatically take a throw. The three backward positions are used for LONG throws.
 
-# 13.0 SUBSTITUTIONS
+# 13.0 Substitutions
 
 You are allowed to make 2 substitutions during the match. You can not substitute a player who has been given a RED card by the referee.
 Only ONE substitution at a time can be made. The KEEPER CAN NOT BE SUBSTITUTED.
@@ -510,7 +510,7 @@ When the ball goes out of play, you will be asked to make a substitution.
 
 The name of one of your players will appear on the screen. Use up and down cursor keys to scan through the players on the field. When the name of the player you wish to substitute appears, press the SPACE BAR.
 
-# 14.0 TACTICS
+# 14.0 Tactics
 
 Tactics employed by each side greatly influences the gameplay and the results. The players move into their tactical positions and provided the tactics have been properly designed, the players are in position to receive passes, attack and defend. Kick Off 2 comes with 8 ready made tactics to be used for 16 bit computers and 4 for 8 bit computers. Amiga & ST have the option to load tactics designed in the Player Manager game can be loaded into Kick Off 2 single game as well as in the league games. The team is however allowed to use only 4 tactics during the match. Selecting the right tactics is therefore quite important.
 
@@ -531,11 +531,11 @@ Each team in the league is allocated 4 tactics. The tactics of each team can be 
 
 You can select the starting tactics to be employed by your team. The tactics can be changed at any time during the match as soon as the ball goes out of play. See 7.1.1 for instructions.
 
-# 15.0 SUDDEN DEATH PENALTY SHOOT OUT
+# 15.0 Sudden Death Penalty Shoot Out
 
 If after an extra time, there is still no result, a penalty shootout takes place. Each side takes five penalties in turn. The winner is the team which scored the most goals. If the number of goals remain equal, each side takes a penalty alternately. After both sides have taken their turn, if there is a goal difference, the team with the most goals is declared the winner. The shoot out continues until there is a goal difference.
 
-# 16.0 GENERAL
+# 16.0 General
 
 The referees in the game have their own characteristics and competence level. Some are more prone than others in disciplinary action. They can give yellow and red cards.
 
@@ -548,7 +548,7 @@ Change Scanner Size  X
 
 Scanner effects the game speed. You are advised to keep it switched on as much as possible.
 
-# 17.0 KIT DESIGN
+# 17.0 Kit Design
 
 ## 17.1 EDITING THE KITS
 
@@ -559,7 +559,7 @@ When all colours have been selected, move the J/S to select the style and press 
 
 SHIRT - Main colour + second colour or Main colour only SHORTS - Second Colour Only
 
-# 18.0 PRACTICE
+# 18.0 Practice
 
 There is an option to practice skills, penalties etc. Press ESC to return to main menu.
 
@@ -574,7 +574,7 @@ The joystick controls of KICK OFF 2 are unique and specially designed for instin
 
 You can practice taking and saving penalties either against the computer or another player. Each player takes and defends 5 penalties. This practice is essential if there is a penalty shoot out at the end of a cup match. See the PENALTIES section for a full description of how to take penalties and KEEPER CONTROLS for defending against penalties. Press ESC to Quit Practice Penalties.
 
-# 19.0 ACTION REPLAY
+# 19.0 Action Replay
 
 Action replay shows the goal scored so that a player can enjoy the glorious moments again. These glorious moments can be saved on a data disk and savoured at a later stage. It is possible to compile a GOLDEN SHOTS disk recording exceptional goals.
 
@@ -615,6 +615,6 @@ Insert the data disk in the drive and select LOAD option. The directory of the d
 Insert GOLDEN GOALS disk in the drive and select the SAVE option.
 Select CLEAR to clear the memory to load more action replays. Repeat the process for the rest of the goals on the match disk. The GOLDEN GOALS disk can be further edited to produce another GOLDEN GOALS disk.
 
-# 20.0 LOADING
+# 20.0 Loading
 
 Insert your KICK OFF 2 disk at the workbench prompt. The Game will load and run automatically.
