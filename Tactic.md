@@ -2,7 +2,6 @@ The tactic position players depending on position of the ball on the pitch irres
 
 ## Details ##
 
-Tactics can be designed using the Player Manager designer
 The pitch is divided in 12 areas like this 
 
 ![tacticregions](http://openkickoff.googlecode.com/files/tacticregions.png)
@@ -21,6 +20,8 @@ There are only 10 players because the goalie does his own thing.
 XY coordinates when were to stand on the pitch, the unit is pixels, with 0,0 at the top left corner flag.
 After that follows where the player should stand during corners, kick offs etc.
 The tactic description seems to be after the fisrt 800 bytes
+
+As example, reading the 5-3-2.tac gives the following results
 
 	Loading tactics file: 5-3-2.tac
 	playerIndex:1
