@@ -2,7 +2,7 @@ The pitches in the games in the Kick Off Series were stored on the floppies usin
 
 ![classic](https://github.com/ssenegas/kickoff/blob/master/android/assets/pitches/classic.png)
 
-In open kick off it is nearly the same except that bitmap has been converted from IFF amiga format to PNG and tilemap has been converted from binary to a TMX file, which is a XML description of the tilemap used by TilED map editor.
+In open kick off it is nearly the same except that the tileset has been converted from IFF amiga format to PNG and the tilemap has been converted from binary to a [TMX map format](http://doc.mapeditor.org/en/latest/reference/tmx-map-format/), which is a XML description of the tilemap used by TilED map editor.
 
 [TilED](http://www.mapeditor.org/) is a generic tile map editor for Windows/Linux/macOS that allows you to create tile layers as well as object layers, containing arbitrary shapes for trigger areas and other purposes.
 
