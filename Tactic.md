@@ -4,7 +4,7 @@ The tactic position players depending on position of the ball on the pitch irres
 
 The pitch is divided in 12 areas like this 
 
-![tacticregions](http://openkickoff.googlecode.com/files/tacticregions.png)
+![tactic regions](https://github.com/ssenegas/kickoff/blob/master/android/assets/tactics/tactic-regions.png)
 
 During the game, depending on the ball location on the pitch, each players knows his home location.
 
