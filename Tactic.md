@@ -1,23 +1,23 @@
-The tactic position players depending on position of the ball on the pitch irrespective as to which side had the possession of the ball.
+The tactic position players depending on the position of the ball on the pitch irrespective as to which side had the possession of the ball.
 
 ## Details ##
 
-The pitch is divided in 12 areas like this 
+The pitch is divided into 12 areas like this 
 
 ![tactic regions](https://github.com/ssenegas/kickoff/blob/master/android/assets/tactics/tactic-regions.png)
 
-During the game, depending on the ball location on the pitch, each players knows his home location.
+During the game, depending on the ball location on the pitch, each player knows his home location.
 
-Since Final Whistle players movements depend on the ball position and whether the team is attacking or defending. Which gives more game strategy. 
+Since Final Whistle player's movements depend on the ball position and whether the team is attacking or defending. Which gives more game strategy. 
 
 ## Original file ##
 
-Here is a detail about internal structure of [Player Manager](http://www.top80sgames.com/site/content/player-manager) original .tac files
-There is only 10 players because the goalie does his own thing. 
+Here is a detail about the internal structure of [Player Manager](http://www.top80sgames.com/site/content/player-manager) original .tac files
+There are only 10 players because the goalkeeper's position is managed separately.
 
 10 players x 20 areas x 1 position (x, y) coded on 2 bytes -> 800 bytes.
 
-XY coordinates when were to stand on the pitch, the unit is pixels, with 0,0 at the top left corner flag.
+XY coordinates when were to stand on the pitch, the unit is pixels, with [0, 0] at the top left corner flag.
 After that follows where the player should stand during corners, kick offs etc.
 The tactic description seems to be after the first 800 bytes
 
@@ -30,7 +30,7 @@ As an example, reading the 5-3-2.tac gives the following results
 	456, 6, 186, 261, 138, 639, 132, 927, 450, 27, 306, 312, 294, 609, 276, 969, 468, 12, 414, 390, 360, 753, 432, 1212, 276, 342, 276, 342, 324, 348, 258, 450, 450, 1, 102, 1350, 462, 1, 480, 1020
 
 ## Current implementation ##
-In open  kick off, this format as been replaced by a xml file
+In open  kick off, this format as been replaced by an XML file
 
     <?xml version="1.0" encoding="UTF-8"?>
         <tactic version="1.0" name="5-3-2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
