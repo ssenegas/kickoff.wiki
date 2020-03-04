@@ -1,6 +1,6 @@
 # Welcome to the kickoff wiki!
 
-Open Kick Off is a football simulation game written in Java.
+Open Kick Off is a football simulation game written in Java with the help of [LibGDX](https://libgdx.badlogicgames.com/).
 
 This game programming project is designed to meet the following objectives:
 
